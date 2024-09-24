@@ -29,7 +29,7 @@ The MPC compiler designer faces a challenge in finding the right balance between
 | CBMC-GC         | C++          | -                  | &#9711;      | &#11044; (C)    | &#9711;  |
 | MP-SPDZ         | Python, C++  | &#11044;           | &#11044;     | &#9711;         | &#9711;  |
 | MPyC            | Python       | &#11044;           | &#9711;      | &#9711;         | &#11044; |
-| mpc-lib         | c++          |                    |              |                 |          |
+| mpc-lib         | c++          | -                  | &#9711;      | &#9711;         | &#11044; |
 
 **Table 1:** Other implementations: Architecture [[Hastings2019](https://doi.org/10.1109/SP.2019.00028)]
 
